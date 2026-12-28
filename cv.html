@@ -1,0 +1,44 @@
+<DOCTYPE html>
+<html LANG=fr>
+	<head>
+		<meta charset="UTF-8">
+		<title>H_TRAORE</title>
+		<link href="css/style.css" rel="stylesheet">
+		<link href="https://fonts.googleapis.com/css2?family=Fascinate&family=Oi&display=swap" rel="stylesheet">
+	</head>
+		<!--<img src="/home/hadama/Documents/licence_1/semestre_1/html_css/tp_1_5/index/img/retro.jpg" alt="image retro" /> 
+		<h3> Exemple</h3>
+		l'image qui se modifie par rapport a l'oppacité marche si ont créer une image dans le HTML en non dans le CSS-->
+	<body> <!--Le menu doit être avant le header car c'est littéralement le corps du site, il ne doit pas contenir la balise headvg-->
+		<header>	<!--C'est là ou je dois mettre tous ce qui est logo du site-->
+			<div id="baniere">
+				<h1>HADAMA TRAORE</h1>
+			</div>
+		</header>
+
+		<nav>	<!--Le menu dois être dans le nav ou dans une balise menu-->
+			<ul>
+				<li id="Accueil"><a href="index.html">Accueil</a></li>
+				<li id="CV"><a href="cv.html" title="CV" class="current">CV</a></li>
+				<li id="Projet"><a href="projet.html">Projet</a></li>
+				<li id="Liens"><a href="liens.html">Liens</a></li>
+			</ul>
+		</nav>
+<!--La balise <article> sert a englobé le tous en général-->
+	<main>	<!--C'est le contenue principal du site web-->
+		<section> <!--Les section sert à organiser les éléments du site web-->
+			<div class="exemple">
+				<h2>CV :</h2> 
+				<embed src="cv/Cv_Hadama_TRAORE.pdf" width="2000" height="1000">
+			</div>
+		</section>
+	</main>
+
+	<footer>
+		<p>Dern&egravere modification : 27 decembre 2026 </p>
+	</footer>
+<!--Les balises blocks permettent d'imbriquer d'autre balise comme par exemple le h1 qui imbrique les balise p et qui génère un retour à la ligne
+ et les inlines sont des balises imbriqué
+ont peut modifié la largeur et la hauteur d'une balise block et non celle d'une balise inline-->
+</body>
+</html>
