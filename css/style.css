@@ -1,0 +1,138 @@
+#baniere h1 {
+    color : white;
+    font-size : 50px;
+    text-align : center;
+    font-family: "Fascinate", sans-serif;
+    background-image : url('img/retro.jpg');/*permet de importer une image et de la mettre en image de font de décore*/
+    /*Lien de l'image libre de droit : https://pixabay.com/fr/illustrations/art-conception-damass%C3%A9-contexte-3561710/ , c'est un site qui utilise des images libre de droit */
+    background-size : cover; /*redimensionne l'image en fonction de la taille de la balise dans notre cas le h1*/
+    /*opacity : 0.20; change l'oppacité, plus il est proche de 0 et plus l'image deviens blanche et plus il est proche de 1 et plus il retrouve ses couleurs.*/
+    /*background-attachment : fixed; pour rendre une image fixe*/
+    /*background-position : top (ou autre position en anglais); permet de définir la position de l'image en fonction du site.*/
+    /*background : url('/home/hadama/Documents/licence_1/semestre_1/html_css/tp_1_5/index/img/retro.jpg') cover center; pour mélanger plusieurs propriété.*/
+    /*width : 600px;*/ /* Pour modifié la talle de notre banière*/
+    /*width : 500px;
+    height : 60px;*/ /*Pour modifié la hauteur de notre baniere*/
+}
+
+.current {
+    font-style : italic;
+    color : red;
+}
+
+h2{
+    font-family : "Fascinate", sans-serif;
+    text-decoration : underline; /*Sers a souligner un élément présent dans la balise h2 dans notre cas c'est bienvenue, line-through c'est pour barrer*/ 
+    text-align : center;
+    /*text-shadow : 1.5px 1.5px 0px black; pour créer une ombre au text*/
+    
+}
+
+footer {
+    background : linear-gradient(90deg, #9E40A8, #F7AE65);
+    text-align: center;
+}
+
+main p {
+    border : 2px solid black; /*Ont initialise la taille du trait de la bordure puis ont initialise son type si elle est solide ou non après ont dit ça couleur, enlever le nombre de px et replacer l'argument solid par double pour que ça s'affiche en double"*/
+    border-radius : 10px;
+    padding : 10px; /*espace entre le texte et le block le margin fait l'espace entre les différents blocks si ont met auto comme valeur il va
+    centrer notre élément*/
+}
+
+/*.element {
+    border-top: 3px #EB5353 dotted;
+    border-right: 3px #F9D923 double;
+    border-bottom: 3px #36AE7C dashed;
+    border-left: 3px #187498 solid;
+} pour changer les côtes de la bordure celle a gauche est normal tandit que celle a droite a une double bordure
+
+.exemple {
+    border-radius : 29% 71% 56% 44% / 44% 45% 55% 56%;
+    box-shadow: 6px 6px black;
+}
+    ont peut mettre des slash et des pourcentage pour isoler les angles
+    le box-shadow permet de mettre des ombre sur les box, ont peut rajouter une 3ème valeur pour 
+    rendre l'ombre flou
+    rajouter un -varleur pour que l'ombre part a l'opposé
+    mettre la plus grande valeur a la fin pour que l'ombre enveloppe toute la box
+*/
+img:hover{ /*Utiliser le nom de la balise puis les :hover pour créer une sous classe dynamique 
+    qui s'active au sur vole*/
+    opacity : 0.2; 
+    align-items: center;
+}
+
+a:hover {
+    text-decoration : underline;
+    color : #FFD3AC;
+}
+
+a:active { /*mets l'élément de la balise a en rouge lorsque ce dernier est CLIQUER*/
+    color : red;
+}
+
+a:focus {   /*Elément selectionné au clavier ou a la sourie*/
+    background-color : black;
+    color : white;
+    outline-color : red;
+}
+
+img:hover + h3{
+    font-family : "Fascinate", sans-serif; /*Modifie le texte h3 si ont survole
+     l'image et transforme le texte en fascinate
+    */
+}
+
+h3 {
+	text-decoration : underline;
+}
+
+
+/* a:visited {
+    color : blue;
+    Affiche les liens qui ont déjà étais cliqué en bleu grâce à visited
+}
+
+* {
+
+}
+
+c'est le selecteur universel, il selectionne toutes les balises
+
+a[title="cliquez"] {
+    mettre les attributs de la propriété
+}
+    sert a modifier le titre de la balise a
+
+a[title*="cliquez"] {
+    mettre les attributs de la propriété
+}
+    cette fois ci, cliquez doit être contenue dans un mot
+*/
+
+/*#Accueil{
+    border : 1px solid black;
+    margin-right : 1745px;
+    border-radius : 6px;
+}
+*/
+#Accueil:hover {
+    background-color : #F0D57F;
+}
+
+#CV:hover {
+    background-color : #BADDE8;
+}
+
+#Projet:hover {
+    background-color : #534E6B;
+}
+
+#Liens:hover {
+    background-color : #F0F0F0;
+}
+/*.exemple {
+    display : flex;*/ /*rendre les boxs flexibles afin de pouvoir les modifier l'ordre ou la manière a notre gise */
+    /*flex-direction : row;*/ /*mets les box à l'horizontal*/
+/*}*/
